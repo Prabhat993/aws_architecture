@@ -1,0 +1,10 @@
+# Ignore Terraform binary folders
+**/.terraform/*
+
+# Ignore State files (Contains sensitive info)
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# Ignore crash logs
+crash.log
